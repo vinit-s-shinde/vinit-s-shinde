@@ -29,8 +29,13 @@
 
 <br />
 
-<!-- Streak -->
+<!-- Streak & Contribution Graph -->
 <div align="center">
   <h2>🔥 Contribution Streak</h2>
   <img src="https://github-readme-streak-stats.herokuapp.com?user=vinit-s-shinde&theme=radical&hide_border=true&background=0D1117&stroke=F73D93&fire=FF2E63&ring=F73D93&currStreakNum=FFFFFF&sideNums=F73D93&currStreakLabel=F73D93&sideLabels=F73D93&dates=FFFFFF" alt="GitHub Streak" />
+
+  <br /><br />
+
+  <h2>📈 Contribution Graph</h2>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vinit-s-shinde&custom_title=Contribution%20Graph&hide_border=true&bg_color=0d1117&color=9D4EDD&line=9D4EDD&point=C9D1D9&area=true&area_color=9D4EDD" alt="Contribution Graph" />
 </div>
